@@ -451,6 +451,7 @@ PRODUCT_PACKAGES += \
     vendor_firmware_mnt_mountpoint
 
 # Perf (CLO system perf stack + vendor HIDL perf@2.0-2.3 libs)
+QCOM_COMMON_PATH := device/qcom/common
 $(call inherit-product, device/qcom/common/system/perf/qti-perf.mk)
 
 PRODUCT_COPY_FILES += \
