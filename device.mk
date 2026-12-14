@@ -454,6 +454,9 @@ PRODUCT_PACKAGES += \
 QCOM_COMMON_PATH := device/qcom/common
 $(call inherit-product, device/qcom/common/system/perf/qti-perf.mk)
 
+PRODUCT_PACKAGES += \
+    libtflite
+
 PRODUCT_COPY_FILES += \
     vendor/qcom/common/vendor/perf-legacy/proprietary/vendor/lib64/vendor.qti.hardware.perf@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.perf@2.0.so \
     vendor/qcom/common/vendor/perf-legacy/proprietary/vendor/lib64/vendor.qti.hardware.perf@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.perf@2.1.so \
