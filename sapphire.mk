@@ -14,9 +14,6 @@ $(call inherit-product, device/xiaomi/sapphire/device.mk)
 # Inherit Neoteric-OS target configuration
 $(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
-# Thermal: override QCOM common 5.15 default (sapphire uses non-netlink thermal)
-$(call soong_config_set,qti_thermal,netlink,false)
-
 # Include our private certificate
 -include vendor/lineage-priv/keys/keys.mk
 

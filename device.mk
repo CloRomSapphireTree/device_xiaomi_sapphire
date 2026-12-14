@@ -527,7 +527,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_SHIPPING_API_LEVEL := 33
 
 # Exclude unused NXP SNxxx NFC HAL (sapphire uses ST NFC)
-PRODUCT_SOURCE_ROOT_DIRS += -vendor/nxp
+PRODUCT_SOURCE_ROOT_DIRS += -vendor/nxp -hardware/xiaomi/aidl/touch
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -571,7 +571,6 @@ PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti \
     libpsi.vendor
 
-$(call soong_config_set,qti_thermal,netlink,false)
 
 # Trusted User Interface
 PRODUCT_PACKAGES += \
