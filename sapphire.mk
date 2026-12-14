@@ -11,18 +11,20 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from sapphire device
 $(call inherit-product, device/xiaomi/sapphire/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit Neoteric-OS target configuration
+$(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
+
+# Thermal: override QCOM common 5.15 default (sapphire uses non-netlink thermal)
+$(call soong_config_set,qti_thermal,netlink,false)
 
 # Include our private certificate
 -include vendor/lineage-priv/keys/keys.mk
 
 # Device configs
-TARGET_BOOT_ANIMATION_RES = 1080
+TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_HAS_UDFPS := true
-WITH_GMS := true
 
-PRODUCT_NAME := lineage_sapphire
+PRODUCT_NAME := sapphire
 PRODUCT_DEVICE := sapphire
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
