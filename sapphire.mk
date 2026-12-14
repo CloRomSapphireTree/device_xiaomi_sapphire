@@ -15,7 +15,7 @@ $(call inherit-product, device/xiaomi/sapphire/device.mk)
 $(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
 # Include our private certificate
--include vendor/lineage-priv/keys/keys.mk
+-include certs/keys.mk
 
 # Device configs
 TARGET_BOOT_ANIMATION_RES := 1080
