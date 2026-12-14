@@ -233,7 +233,7 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # Sepolicy
 TARGET_EXCLUDE_QCOM_SEPOLICY := true
-include device/qcom/sepolicy_vndr/sm8550/SEPolicy.mk
+include device/qcom/sepolicy_vndr/sm6225/SEPolicy.mk
 include device/qcom/common/sepolicy/SEPolicy.mk
 -include device/neoteric/sepolicy/qcom/sepolicy.mk
 include device/xiaomi/sepolicy/SEPolicy.mk
