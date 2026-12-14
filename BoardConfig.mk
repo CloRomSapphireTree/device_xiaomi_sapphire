@@ -64,6 +64,7 @@ TARGET_PROVIDES_AUDIO_HAL := true
 $(call soong_config_set, ufsbsg, ufsframework, bsg)
 
 # Bootloader
+TARGET_BOARD_INFO_FILE := $(DEVICE_PATH)/board-info.txt
 TARGET_BOOTLOADER_BOARD_NAME := bengal
 
 # Camera
@@ -94,6 +95,7 @@ TARGET_PER_MGR_ENABLED := true
 
 # Init
 TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):init_sapphire
+TARGET_RECOVERY_DEVICE_MODULES := init_sapphire
 
 # Kernel prebuilt
 BOARD_USES_DT := true
