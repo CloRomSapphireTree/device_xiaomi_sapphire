@@ -14,9 +14,6 @@ $(call inherit-product, device/xiaomi/sapphire/device.mk)
 # Inherit Neoteric-OS target configuration
 $(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
-# Include our private certificate
--include certs/keys.mk
-
 # Device configs
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_HAS_UDFPS := true
