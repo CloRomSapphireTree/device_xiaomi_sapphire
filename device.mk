@@ -534,7 +534,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_SHIPPING_API_LEVEL := 33
 
 # Exclude unused NXP SNxxx NFC HAL (sapphire uses ST NFC)
-PRODUCT_SOURCE_ROOT_DIRS += -vendor/nxp -hardware/xiaomi/aidl/touch
+PRODUCT_SOURCE_ROOT_DIRS += -vendor/nxp -hardware/xiaomi/aidl/touch -packages/apps/RemoteButtons
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
